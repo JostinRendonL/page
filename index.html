@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blade & Co. — Luxury Premium Barbershop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="nav">
+  <div class="logo-nav">BLADE <span>&</span> CO.</div>
+  
+  <div class="nav-links-wrapper">
+    <ul>
+      <li><a href="#services" data-i18n="nav_services">Servicios</a></li>
+      <li><a href="#barbers" data-i18n="nav_team">Equipo</a></li>
+      <li><a href="#gallery" data-i18n="nav_gallery">Galería</a></li>
+      <li><a href="#booking" data-i18n="nav_booking">Reservar</a></li>
+    </ul>
+    
+    <div class="nav-actions">
+      <button id="lang-toggle" class="lang-btn">EN</button>
+      <button class="nav-cta" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})" data-i18n="nav_cta">Agendar Cita</button>
+    </div>
+  </div>
+
+  <button class="mobile-menu-btn" aria-label="Menu">☰</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <div class="eyebrow-line"></div>
+      <span data-i18n="hero_eyebrow">Barbería Premium · Guayaquil</span>
+    </div>
+    <h1 data-i18n="hero_title">EL ARTE<br>DE <span class="accent">ESTAR</span><br>BIEN</h1>
+    <p data-i18n="hero_desc">Más que un corte. Una experiencia. En Blade & Co. cada cliente recibe atención personalizada, técnica de precisión y el estilo que siempre buscaste.</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-gold" data-i18n="hero_btn_book">Reservar Ahora</a>
+      <a href="#services" class="btn-ghost" data-i18n="hero_btn_services">Ver Servicios</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1200&q=80" alt="Luxury Barbershop">
+    <div class="hero-badge">
+      <div class="hero-badge-inner">
+        <div class="num">10+</div>
+        <div class="label" data-i18n="hero_badge_exp">Años de<br>experiencia</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">2K+</div><div class="stat-label" data-i18n="stats_clients">Clientes satisfechos</div></div>
+  <div class="stat-item"><div class="stat-num">10</div><div class="stat-label" data-i18n="stats_years">Años en el mercado</div></div>
+  <div class="stat-item"><div class="stat-num">6</div><div class="stat-label" data-i18n="stats_barbers">Barberos expertos</div></div>
+  <div class="stat-item"><div class="stat-num">★4.9</div><div class="stat-label" data-i18n="stats_rating">Calificación Google</div></div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-tag-line fade-up"><div class="tag-line"></div><span data-i18n="services_tag">Lo que hacemos</span></div>
+  <h2 class="section-title fade-up" data-i18n="services_title">NUESTROS<br>SERVICIOS</h2>
+  <div class="services-grid">
+    <div class="service-card fade-up">
+      <div class="service-num">01</div>
+      <div class="service-icon">✂️</div>
+      <h3 class="service-name" data-i18n="service_1_name">Corte Clásico</h3>
+      <p class="service-desc" data-i18n="service_1_desc">Corte profesional adaptado a tu tipo de cabello y estructura facial. Incluye lavado, corte y peinado final.</p>
+      <div class="service-price">$12 <span data-i18n="service_1_price">/ sesión</span></div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-num">02</div>
+      <div class="service-icon">🪒</div>
+      <h3 class="service-name" data-i18n="service_2_name">Afeitado con Navaja</h3>
+      <p class="service-desc" data-i18n="service_2_desc">Afeitado tradicional con navaja recta, toalla caliente y productos premium. La experiencia más clásica de la barbería.</p>
+      <div class="service-price">$15 <span data-i18n="service_2_price">/ sesión</span></div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-num">03</div>
+      <div class="service-icon">🧔</div>
+      <h3 class="service-name" data-i18n="service_3_name">Perfilado de Barba</h3>
+      <p class="service-desc" data-i18n="service_3_desc">Diseño y perfilado preciso de barba con acabado limpio. Mantén tu estilo definido y profesional cada semana.</p>
+      <div class="service-price">$10 <span data-i18n="service_3_price">/ sesión</span></div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-num">04</div>
+      <div class="service-icon">💈</div>
+      <h3 class="service-name" data-i18n="service_4_name">Combo Premium</h3>
+      <p class="service-desc" data-i18n="service_4_desc">Corte + afeitado con navaja + perfilado de barba. El paquete completo para lucir impecable de cabeza a cuello.</p>
+      <div class="service-price">$30 <span data-i18n="service_4_price">/ sesión</span></div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-num">05</div>
+      <div class="service-icon">🎨</div>
+      <h3 class="service-name" data-i18n="service_5_name">Coloración & Tinte</h3>
+      <p class="service-desc" data-i18n="service_5_desc">Desde decoloraciones hasta tintes de fantasía. Técnicas modernas con productos de alta calidad sin dañar el cabello.</p>
+      <div class="service-price">$25 <span data-i18n="service_5_price">desde</span></div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-num">06</div>
+      <div class="service-icon">💆</div>
+      <h3 class="service-name" data-i18n="service_6_name">Tratamiento Capilar</h3>
+      <p class="service-desc" data-i18n="service_6_desc">Mascarillas hidratantes, keratina y tratamientos anticaída. Cuida tu cabello con la misma seriedad que tu estilo.</p>
+      <div class="service-price">$20 <span data-i18n="service_6_price">desde</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BARBERS -->
+<section class="barbers" id="barbers">
+  <div class="section-tag-line fade-up"><div class="tag-line"></div><span data-i18n="team_tag">Nuestro equipo</span></div>
+  <h2 class="section-title fade-up" data-i18n="team_title">LOS<br>MAESTROS</h2>
+  <div class="barbers-grid">
+    <div class="barber-card fade-up">
+      <img class="barber-img" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80" alt="Barbero 1">
+      <div class="barber-overlay">
+        <div class="barber-name">MIGUEL TORRES</div>
+        <div class="barber-role" data-i18n="team_role_1">Master Barber</div>
+        <div class="barber-exp" data-i18n="team_exp_1">12 años de experiencia</div>
+      </div>
+    </div>
+    <div class="barber-card fade-up">
+      <img class="barber-img" src="https://images.unsplash.com/photo-1634942537034-2531766767d1?w=800&q=80" alt="Barbero 2">
+      <div class="barber-overlay">
+        <div class="barber-name">KEVIN PALACIOS</div>
+        <div class="barber-role" data-i18n="team_role_2">Senior Barber</div>
+        <div class="barber-exp" data-i18n="team_exp_2">8 años de experiencia</div>
+      </div>
+    </div>
+    <div class="barber-card fade-up">
+      <img class="barber-img" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80" alt="Barbero 3">
+      <div class="barber-overlay">
+        <div class="barber-name">ANDRÉS MORA</div>
+        <div class="barber-role" data-i18n="team_role_3">Fade Specialist</div>
+        <div class="barber-exp" data-i18n="team_exp_3">6 años de experiencia</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<div class="gallery-bar" id="gallery">
+  <div class="gal-item"><img src="https://images.unsplash.com/photo-1587909209111-5097ee578ec3?w=800&q=80" alt="Barbería interior"></div>
+  <div class="gal-item"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=80" alt="Corte"></div>
+  <div class="gal-item"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80" alt="Afeitado"></div>
+  <div class="gal-item"><img src="https://images.unsplash.com/photo-1622288432450-277d0fef5ed6?w=800&q=80" alt="Barba"></div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-tag-line fade-up"><div class="tag-line"></div><span data-i18n="test_tag">Lo que dicen</span></div>
+  <h2 class="section-title fade-up" data-i18n="test_title">CLIENTES<br>QUE CONFÍAN</h2>
+  <div class="test-row">
+    <div class="test-card fade-up">
+      <div class="stars">★★★★★</div>
+      <p class="test-text" data-i18n="test_1_desc">"Miguel me salvó antes de mi entrevista de trabajo. Llegué sin cita, me atendieron igual y quedé impecable. Ahora soy cliente fijo."</p>
+      <div class="test-author">Roberto Sánchez</div>
+      <div class="test-date" data-i18n="test_1_date">Google Reviews · Hace 2 semanas</div>
+    </div>
+    <div class="test-card fade-up">
+      <div class="stars">★★★★★</div>
+      <p class="test-text" data-i18n="test_2_desc">"El combo premium vale cada centavo. Salen con el afeitado más limpio que he tenido en mi vida. El ambiente es brutal también."</p>
+      <div class="test-author">Diego Menéndez</div>
+      <div class="test-date" data-i18n="test_2_date">Google Reviews · Hace 1 mes</div>
+    </div>
+    <div class="test-card fade-up">
+      <div class="stars">★★★★★</div>
+      <p class="test-text" data-i18n="test_3_desc">"Llevo 3 años yendo solo aquí. Kevin conoce mi estilo mejor que yo mismo. No voy a ningún otro lugar aunque me quede más lejos."</p>
+      <div class="test-author">Luis Figueroa</div>
+      <div class="test-date" data-i18n="test_3_date">Google Reviews · Hace 3 semanas</div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="booking-img">
+    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1200&q=80" alt="Barbería Reservas">
+  </div>
+  <div class="booking-form-wrap fade-up">
+    <div class="section-tag-line" style="margin-bottom:1rem;"><div class="tag-line"></div><span data-i18n="book_tag">Agenda tu cita</span></div>
+    <h2 class="section-title" style="font-size:3rem;margin-bottom:2rem;" data-i18n="book_title">RESERVA<br>AHORA</h2>
+    <div class="form-grid">
+      <div class="f-group">
+        <label data-i18n="book_name">Nombre</label>
+        <input type="text" placeholder="Tu nombre" data-i18n-placeholder="book_name">
+      </div>
+      <div class="f-group">
+        <label data-i18n="book_phone">Teléfono</label>
+        <input type="tel" placeholder="+593 99..." data-i18n-placeholder="book_phone">
+      </div>
+      <div class="f-group">
+        <label data-i18n="book_service">Servicio</label>
+        <select>
+          <option data-i18n="service_1_name">Corte Clásico — $12</option>
+          <option data-i18n="service_2_name">Afeitado con Navaja — $15</option>
+          <option data-i18n="service_3_name">Perfilado de Barba — $10</option>
+          <option data-i18n="service_4_name">Combo Premium — $30</option>
+          <option data-i18n="service_5_name">Coloración — desde $25</option>
+          <option data-i18n="service_6_name">Tratamiento Capilar — desde $20</option>
+        </select>
+      </div>
+      <div class="f-group">
+        <label data-i18n="book_barber">Barbero</label>
+        <select>
+          <option>Miguel Torres</option>
+          <option>Kevin Palacios</option>
+          <option>Andrés Mora</option>
+          <option data-i18n="opt_barber_any">Sin preferencia</option>
+        </select>
+      </div>
+      <div class="f-group">
+        <label data-i18n="book_date">Fecha</label>
+        <input type="date">
+      </div>
+      <div class="f-group">
+        <label data-i18n="book_time">Hora</label>
+        <select>
+          <option>09:00</option><option>10:00</option><option>11:00</option>
+          <option>12:00</option><option>14:00</option><option>15:00</option>
+          <option>16:00</option><option>17:00</option><option>18:00</option>
+        </select>
+      </div>
+    </div>
+    <button class="book-btn" data-i18n="book_btn">CONFIRMAR CITA</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-brand">
+    <span class="f-logo">BLADE <span>&</span> CO.</span>
+    <p data-i18n="f_desc">Barbería premium en Guayaquil desde 2015. Técnica, estilo y la mejor experiencia para el hombre moderno.</p>
+  </div>
+  <div class="f-col">
+    <h4 data-i18n="f_col1_title">Servicios</h4>
+    <ul>
+      <li><a href="#" data-i18n="f_col1_1">Corte Clásico</a></li>
+      <li><a href="#" data-i18n="f_col1_2">Afeitado</a></li>
+      <li><a href="#" data-i18n="f_col1_3">Barba</a></li>
+      <li><a href="#" data-i18n="f_col1_4">Combo Premium</a></li>
+    </ul>
+  </div>
+  <div class="f-col">
+    <h4 data-i18n="f_col2_title">Nosotros</h4>
+    <ul>
+      <li><a href="#" data-i18n="f_col2_1">El Equipo</a></li>
+      <li><a href="#" data-i18n="f_col2_2">Historia</a></li>
+      <li><a href="#" data-i18n="f_col2_3">Galería</a></li>
+    </ul>
+  </div>
+  <div class="f-col">
+    <h4 data-i18n="f_col3_title">Contacto</h4>
+    <ul>
+      <li><a href="#" data-i18n="f_col3_1">Urdesa, Guayaquil</a></li>
+      <li><a href="#" data-i18n="f_col3_2">+593 99 987 6543</a></li>
+      <li><a href="#" data-i18n="f_col3_3">Lun–Sáb 9am–8pm</a></li>
+      <li><a href="#" data-i18n="f_col3_4">hola@bladeandco.ec</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <span data-i18n="f_bottom">© 2026 Blade & Co. Todos los derechos reservados.</span>
+  <div class="socials">
+    <a href="#">IG</a><a href="#">FB</a><a href="#">TK</a>
+  </div>
+</div>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/593986456791" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12.031 0C5.422 0 0 5.42 0 12.03c0 2.12.553 4.188 1.6 6.002L.15 23.364l5.48-1.436c1.761.944 3.737 1.442 5.765 1.442h.004c6.608 0 12.029-5.422 12.029-12.032 0-3.202-1.246-6.213-3.51-8.477A11.968 11.968 0 0 0 12.031 0zm0 21.411H12.027c-1.802 0-3.567-.485-5.115-1.402l-.367-.218-3.8.995.998-3.7-.238-.38c-1.008-1.597-1.54-3.447-1.54-5.352 0-5.534 4.505-10.04 10.041-10.04 2.682 0 5.203 1.045 7.098 2.942a10.007 10.007 0 0 1 2.936 7.095c-.001 5.536-4.507 10.04-10.04 10.04zm5.503-7.525c-.302-.15-1.785-.882-2.062-.982-.278-.101-.482-.151-.683.151-.202.302-.782.982-.958 1.183-.176.202-.352.227-.654.076-.302-.15-1.272-.469-2.424-1.496-.897-.8-1.503-1.788-1.68-2.09-.176-.302-.019-.465.132-.616.136-.136.302-.353.453-.53.15-.176.202-.302.302-.503.101-.201.05-.377-.025-.528-.076-.151-.683-1.645-.935-2.253-.246-.593-.496-.513-.683-.522-.176-.009-.377-.009-.578-.009s-.528.075-.805.377c-.278.302-1.057 1.032-1.057 2.518 0 1.486 1.082 2.922 1.233 3.123.151.202 2.13 3.25 5.158 4.557 2.155.932 2.87.973 3.926.822 1.057-.151 3.422-1.398 3.9-2.755.48-1.357.48-2.518.33-2.755-.152-.236-.554-.388-.856-.538z"/>
+  </svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
